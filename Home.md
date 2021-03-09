@@ -17,6 +17,8 @@ Distal regulatory regions are usually found to be flanked by both H3K27ac and H3
 
 
 ```
+#!/bin/bash
+
 for mark in H3K4me1 H3K27ac
 do
 
