@@ -130,6 +130,11 @@ for line in open_input.readlines(): # for each line in the input file
 
 ````
 
+````
+python ../bin/get.distance.py --input annotation/gene.starts.chr1.tsv --start 980000
+````
+> ENSG00000187642.9	982093	2093
+
 ## Task 6 
 For each regulatory element contained in the file regulatory.elements.starts.tsv, retrieve the closest gene and the distance to the closest gene using the python script you created above. Use the command below as a starting point:
 
